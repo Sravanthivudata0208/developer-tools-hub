@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developer Tools Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Developer Tools Hub</h1>
+<button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</header>
+
+<div class="container">
+
+<div class="tool">
+<h2>Password Generator</h2>
+<input type="text" id="password" readonly>
+<button onclick="generatePassword()">Generate</button>
+<button onclick="copyPassword()">Copy</button>
+</div>
+
+<div class="tool">
+<h2>Random Color Generator</h2>
+<button onclick="generateColor()">Generate Color</button>
+<p id="colorCode"></p>
+</div>
+
+<div class="tool">
+<h2>Character Counter</h2>
+<textarea id="textInput" placeholder="Type something..."></textarea>
+<p>Characters: <span id="count">0</span></p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
